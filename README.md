@@ -15,4 +15,5 @@ Welcome to my Data Structures and Algorithms repository! This repository serves 
 Clone the repository to your local machine:
 
 ```bash
-git clone [https://github.com/Saravanakumar2602/DSA.git]
+git clone https://github.com/Saravanakumar2602/DSA.git
+```
