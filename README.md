@@ -7,6 +7,7 @@ Welcome to my Data Structures and Algorithms repository! This repository serves 
 | Folder / Topic | Description / Status |
 | :--- | :--- |
 | [01. Sorting](01.Sorting) | Sorting algorithms and implementations |
+| [02. Arrays](02.Arrays) | Array operations, traversals, and problem solutions |
 
 ---
 
@@ -15,5 +16,5 @@ Welcome to my Data Structures and Algorithms repository! This repository serves 
 Clone the repository to your local machine:
 
 ```bash
-git clone https://github.com/Saravanakumar2602/DSA.git
+git clone [https://github.com/Saravanakumar2602/DSA.git](https://github.com/Saravanakumar2602/DSA.git)
 ```
